@@ -1,7 +1,7 @@
-更新时间: 2026-12-21 08:55:09（北京时间）
+更新时间: 2026-12-21 14:41:31（北京时间）
 
 更新时间,#genre#
-2026-12-21 08:55:09,http://francis-228.indevs.in/LOGO/Disclaimer.mp4
+2026-12-21 14:41:31,http://francis-228.indevs.in/LOGO/Disclaimer.mp4
 
 央视频道,#genre#
 CCTV1,http://60.220.163.54:4022/rtp/226.0.2.153:9136$山西联通
